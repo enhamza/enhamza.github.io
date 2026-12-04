@@ -44,12 +44,6 @@ Short refresher on matrix analysis and optimization for students with different 
 Introduction à l'analyse convexe et à l'optimisation. Des coquilles peuvent subsister — n'hésitez pas à les signaler.
 Les notes complètes du cours sont disponibles ici : [Bases d'analyse convexe et optimisation](https://enhamza.github.io/files/BACO/index.html).
 
-### 📘 Notes de cours
-
-Poly complet, version de décembre 2026 (chapitres 0 à 5 : rappels, ensembles convexes, fonctions convexes, optimisation convexe, algorithmes, compléments) : [PDF](https://enhamza.github.io/files/BACO/lectures.pdf) — [page du poly](https://enhamza.github.io/files/BACO/index.html).
-
-
-
 ### 📝 Travaux dirigés
 
 | TD | Thème | Document |
