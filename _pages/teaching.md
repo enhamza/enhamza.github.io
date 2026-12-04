@@ -2,7 +2,7 @@
 layout: archive
 title: "Teaching"
 permalink: /teaching/
-author_profile: trueæ
+author_profile: true
 ---
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
@@ -46,11 +46,7 @@ Les notes complètes du cours sont disponibles ici : [Bases d'analyse convexe et
 
 ### 📘 Notes de cours
 
-| Séance | Thème | Document |
-|--------|-------|----------|
-| Cours 0 | Introduction et rappels | [PDF](https://enhamza.github.io/files/BACO/2026-2027/ch0.pdf) |
-| Cours 1 | Ensembles convexes | [PDF](https://enhamza.github.io/files/BACO/2026-2027/ch1-ens-cvx.pdf) |
-| Cours 2 | Fonctions convexes | [PDF](https://enhamza.github.io/files/BACO/2026-2027/ch2-fct-cvx.pdf) |
+Poly complet, version de décembre 2026 (chapitres 0 à 5 : rappels, ensembles convexes, fonctions convexes, optimisation convexe, algorithmes, compléments) : [PDF](https://enhamza.github.io/files/BACO/lectures.pdf) — [page du poly](https://enhamza.github.io/files/BACO/index.html).
 
 
 
@@ -61,7 +57,7 @@ Les notes complètes du cours sont disponibles ici : [Bases d'analyse convexe et
 | TD1 | Introduction et rappels | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD1.pdf) |
 | TD2 | Ensembles convexes | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD2.pdf) |
 | TD3 | Fonctions convexes | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD3.pdf) |
-| TD4 | Optimisation convexe | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD3.pdf) |
+| TD4 | Optimisation convexe | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD4.pdf) |
 
 
 ---
