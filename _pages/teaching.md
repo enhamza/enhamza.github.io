@@ -52,6 +52,8 @@ Les notes complètes du cours sont disponibles ici : [Bases d'analyse convexe et
 | TD2 | Ensembles convexes | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD2.pdf) |
 | TD3 | Fonctions convexes | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD3.pdf) |
 | TD4 | Optimisation convexe | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD4.pdf) |
+| TD5 | Algorithmes d'optimisation  | [PDF](https://enhamza.github.io/files/BACO/2026-2027/TD5.pdf) |
+
 
 
 ---
